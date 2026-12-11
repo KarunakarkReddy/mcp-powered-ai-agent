@@ -1,0 +1,27 @@
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Local database
+data/database/knowledge.db
+
+# Vector database
+data/vector_store/
+
+# OS files
+.DS_Store
+Thumbs.db

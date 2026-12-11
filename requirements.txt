@@ -1,0 +1,11 @@
+mcp>=1.12,<2
+langgraph>=1,<2
+langchain-ollama
+langchain-openai
+langchain-mcp-adapters
+fastapi
+uvicorn
+streamlit
+httpx
+python-dotenv
+pytest
